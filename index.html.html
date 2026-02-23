@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>모바일 청첩장</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* 전체 높이 설정 */
+html, body {
+    height: 100%;
+}
+
+/* 기본 바디 설정 + 푸터 하단 고정용 flex */
+body {
+    margin: 0;
+    font-family: 'Noto Serif KR', serif;
+    background-color: #f8f5f0;
+    color: #4a4a4a;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* 본문이 남는 공간 채우게 */
+.content {
+    flex: 1;
+}
+
+/* 섹션 여백 */
+.section {
+    padding: 60px 20px;
+}
+
+/* 제목 */
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-weight: 300;
+}
+
+/* 구분선 */
+.divider {
+    width: 40px;
+    height: 2px;
+    background-color: #c8bfae;
+    margin: 20px auto;
+}
+
+/* 버튼 */
+.button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+    background-color: #c8bfae;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* 갤러리 사진 */
+.gallery img {
+    display: block;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* 푸터 */
+footer {
+    padding: 20px;
+    font-size: 12px;
+    color: #888;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="content">
+
+    <!-- 인트로 -->
+    <div class="section">
+        <h2>We Are Getting Married</h2>
+        <div class="divider"></div>
+        <h1>김영익 ♥ 이서연</h1>
+        <p>2026년 2월 28일 토요일 오후 2시</p>
+    </div>
+
+    <!-- 초대 문구 -->
+    <div class="section">
+        <div class="divider"></div>
+        <p>
+        초대합니다<br><br>
+        사랑과 신뢰로 한 걸음 한 걸음<br>
+        서로의 인생에 다가선 두 사람이<br>
+        이제 하나가 되어 새로운 시작을 하려 합니다.<br><br>
+        귀한 걸음으로 오셔서<br>
+        축복해 주시고 함께해 주세요.
+        </p>
+    </div>
+
+    <!-- 장소 안내 -->
+    <div class="section">
+        <div class="divider"></div>
+        <h2>예식 안내</h2>
+        <p>
+        HW컨벤션센터 웨딩홀 2층 에메랄드홀<br>
+        서울 종로구 자하문로 255 HW컨벤션센터 하림각
+        </p>
+
+        <a class="button"
+           href="https://map.naver.com/p/entry/place/12873496"
+           target="_blank">
+           지도 보기
+        </a>
+    </div>
+
+    <!-- 갤러리 -->
+    <div class="section gallery">
+        <div class="divider"></div>
+        <img src="wedding.png" alt="웨딩사진">
+    </div>
+
+</div>
+
+<footer>
+    © 2026 김영익 ♥ 이서연
+</footer>
+
+</body>
+</html>
